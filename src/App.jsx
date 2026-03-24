@@ -8,11 +8,29 @@ const fetchPlayers = () =>{
  return fetch('/players.json').then(res => res.json());
 }
 
+const PlayersPromise = fetchPlayers();
+
 
 function App() {
 
-  const PlayersPromise = fetchPlayers();
+
   const [toggle, setToggle] = useState(true);
+
+
+
+   const [selectedPlayers, setSelectedPlayers] = useState([]);
+
+  const SelectedBtn = (player) => {
+   
+    if (!selectedPlayers.find(p => p.id === player.id)) {
+      setSelectedPlayers([...selectedPlayers, player]);
+    }
+  }
+
+  const removePlayer = (id) => {
+  const remove = selectedPlayers.filter(p => p.id !== id);
+  setSelectedPlayers(remove);
+};
 
 
   return (
@@ -25,13 +43,13 @@ function App() {
     <div className='flex justify-between max-w-[1180px] mx-3 md:mx-auto my-8 items-center '>
       <h1 className='text-2xl text-black font-semibold'>
         {
-          toggle === true ? "Available Players" : "Selected Players"
+          toggle === true ? "Available Players" : `Selected Players(${selectedPlayers.length})`
         }
         </h1> 
 
       <div className='flex'>
           <button onClick={() => {setToggle(true)}} className={`border-1 border-gray-400 border-r-0 px-3 py-2 rounded-l-[12px] cursor-pointer font-medium text-gray-900 ${toggle === true ? "bg-lime-500" : ""}`}>Available</button>
-          <button onClick={() => {setToggle(false)}} className={`border-1 border-gray-400 border-l-0 px-3 py-2 rounded-r-[12px] cursor-pointer font-medium text-gray-900 ${toggle === false ? "bg-lime-500" : ""}`}>Selected <span>(0)</span></button>
+          <button onClick={() => {setToggle(false)}} className={`border-1 border-gray-400 border-l-0 px-3 py-2 rounded-r-[12px] cursor-pointer font-medium text-gray-900 ${toggle === false ? "bg-lime-500" : ""}`}>Selected <span>({selectedPlayers.length})</span></button>
       </div>
       
     </div>
@@ -42,8 +60,9 @@ function App() {
         <span className="loading loading-spinner text-info text-4xl"></span>
        </div>
         }>
-       <AvailablePlayers PlayersPromise={PlayersPromise} />
-     </Suspense> :  <SelectedPlayers></SelectedPlayers>
+       <AvailablePlayers PlayersPromise={PlayersPromise} SelectedBtn={SelectedBtn} selectedPlayers={selectedPlayers} />
+
+     </Suspense> :  <SelectedPlayers selectedPlayers={selectedPlayers} removePlayer={removePlayer}></SelectedPlayers>
     }
 
     </>

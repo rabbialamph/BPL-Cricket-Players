@@ -1,11 +1,11 @@
 import { Flag, ShieldUser } from 'lucide-react';
 import React from 'react';
 
-const Player = ({player}) => {
+const Player = ({player, SelectedBtn, selectedPlayers}) => {
 
-    const {player_image, player_name, player_country, playing_role, rating, batting_style, bowling_style, price} = player;
+    const {player_image, player_name, player_country, playing_role, rating, batting_style, bowling_style, price, id} = player;
 
-
+   const isSelected = selectedPlayers.find(p => p.id === id);
     return (
         <div>
 
@@ -13,7 +13,7 @@ const Player = ({player}) => {
                  <figure>
                      <img className='h-60 w-full'
                         src={player_image}
-                        alt="" />
+                        alt={player_name} />
                  </figure>
 
                  <div className="card-body">
@@ -41,7 +41,11 @@ const Player = ({player}) => {
                     <div className='flex items-center justify-between'>
                     <p className='text-gray-900 font-semibold'>Price : {price}</p>
                      <div className="card-actions justify-end">
-                       <button className="btn btn-xs">Choose Player</button>
+                       <button type="button"  onClick={()=>SelectedBtn(player)} className="btn btn-xs">
+                        {
+                            isSelected ? "Selected" : "Choose Players"
+                        }
+                       </button>
                      </div>
                     </div>
                      
