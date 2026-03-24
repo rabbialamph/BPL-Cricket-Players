@@ -1,0 +1,223 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Dasun Shanaka",
+    "player_country": "Sri Lanka",
+    "playing_role": "All-rounder",
+    "rating": 8.5,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price": "USD 55,000"
+  },
+  {
+    "id": 2,
+    "player_image": "https://i.ibb.co.com/RTDH08Gp/image.png",
+    "player_name": "Towhid Hridoy",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 9.1,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "USD 73,600"
+  },
+  {
+    "id": 3,
+    "player_image": "https://i.ibb.co.com/7JzsCXY5/1632749-litton-das.avif",
+    "player_name": "Litton Das",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper Batter",
+    "rating": 8.8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "USD 56,000"
+  },
+  {
+    "id": 4,
+    "player_image": "https://i.ibb.co.com/Xnccpvd/FM2eqxfag-AEvdmw.jpg",
+    "player_name": "Mohammad Naim Sheikh",
+    "player_country": "Bangladesh",
+    "playing_role": "Opening Batter",
+    "rating": 8.9,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": "BDT 1.07 Crore"
+    
+  },
+  {
+    "id": 5,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Taskin Ahmed",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 9.2,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price": "Direct Signing"
+  },
+  {
+    "id": 6,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Mehidy Hasan Miraz",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 9.0,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "BDT 80 Lakh"
+  },
+  {
+    "id": 7,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Tanzid Hasan Tamim",
+    "player_country": "Bangladesh",
+    "playing_role": "Opening Batter",
+    "rating": 8.4,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": "Direct Signing"
+  },
+  {
+    "id": 8,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 9.5,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "Direct Signing"
+  },
+  {
+    "id": 9,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 9.1,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "price": "Direct Signing"
+  },
+  {
+    "id": 10,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Alex Hales",
+    "player_country": "England",
+    "playing_role": "Opening Batter",
+    "rating": 8.9,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "price": "USD 80,000"
+  },
+  {
+    "id": 11,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Jaker Ali Anik",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper Batter",
+    "rating": 8.2,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "BDT 50 Lakh"
+  },
+  {
+    "id": 12,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Mahedi Hasan",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8.6,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "price": "BDT 50 Lakh"
+  },
+  {
+    "id": 13,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Mohammad Mithun",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper Batter",
+    "rating": 7.8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "BDT 52 Lakh"
+  },
+  {
+    "id": 14,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Habibur Rahman Sohan",
+    "player_country": "Bangladesh",
+    "playing_role": "Batter",
+    "rating": 7.5,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "USD 40,000"
+  },
+  {
+    "id": 15,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "playing_role": "Opening Batter",
+    "rating": 8.7,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "N/A",
+    "price": "Retained"
+  },
+  {
+    "id": 16,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Mushfiqur Rahim",
+    "player_country": "Bangladesh",
+    "playing_role": "Wicketkeeper Batter",
+    "rating": 8.8,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "N/A",
+    "price": "BDT 35 Lakh"
+  },
+  {
+    "id": 17,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Khushdil Shah",
+    "player_country": "Pakistan",
+    "playing_role": "All-rounder",
+    "rating": 8.4,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Slow left-arm orthodox",
+    "price": "USD 60,000"
+  },
+  {
+    "id": 18,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Nahid Rana",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.3,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "price": "BDT 30 Lakh"
+  },
+  {
+    "id": 19,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Rishad Hossain",
+    "player_country": "Bangladesh",
+    "playing_role": "All-rounder",
+    "rating": 8.5,
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm legbreak",
+    "price": "BDT 80 Lakh"
+  },
+  {
+    "id": 20,
+    "player_image": "https://i.ibb.co.com/d0bmwvk6/Dasun-Shanaka.jpg",
+    "player_name": "Shoriful Islam",
+    "player_country": "Bangladesh",
+    "playing_role": "Bowler",
+    "rating": 8.8,
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm medium-fast",
+    "price": "Direct Signing"
+  }
+]
