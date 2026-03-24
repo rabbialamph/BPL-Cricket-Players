@@ -1,9 +1,33 @@
 import { Flag, ShieldUser } from 'lucide-react';
 import React from 'react';
+ import { toast } from 'react-toastify';
 
-const Player = ({player, SelectedBtn, selectedPlayers}) => {
+const Player = ({player, SelectedBtn, selectedPlayers, setCoin, coin}) => {
+    
+    
+    const {
+        player_image, 
+        player_name, 
+        player_country, 
+        playing_role, 
+        rating, 
+        batting_style, 
+        bowling_style, 
+        price, 
+        id
+    } = player;
 
-    const {player_image, player_name, player_country, playing_role, rating, batting_style, bowling_style, price, id} = player;
+    const handleclick = ()=> {
+       let newCoin = coin - price;
+       if(newCoin >= 0){
+         setCoin(coin - price);
+       }else{
+        toast.success(`${player_name} Not enough coin to purchase this players`);
+        return;
+       }
+        toast.success(`${player_name} selected successfully!`);
+        SelectedBtn(player); 
+    }
 
    const isSelected = selectedPlayers.find(p => p.id === id);
     return (
@@ -31,7 +55,9 @@ const Player = ({player, SelectedBtn, selectedPlayers}) => {
                      
 
 
-                     <p className='text-gray-900'><span className='font-semibold text-gray-900'>Rating : </span> {rating}</p>
+                     <p className='text-gray-900'>
+                        <span className='font-semibold text-gray-900'>Rating : </span> {rating}
+                      </p>
 
                      <div className='flex'>
                            <p className='text-gray-900'>{batting_style}</p>
@@ -41,7 +67,9 @@ const Player = ({player, SelectedBtn, selectedPlayers}) => {
                     <div className='flex items-center justify-between'>
                     <p className='text-gray-900 font-semibold'>Price : {price}</p>
                      <div className="card-actions justify-end">
-                       <button type="button"  onClick={()=>SelectedBtn(player)} className="btn btn-xs">
+                       <button type="button" 
+                       disabled={isSelected ? true : false} 
+                       onClick={handleclick} className="btn btn-xs">
                         {
                             isSelected ? "Selected" : "Choose Players"
                         }

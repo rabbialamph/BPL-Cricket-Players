@@ -1,5 +1,5 @@
 import React from 'react';
-
+ import { toast } from 'react-toastify';
 import { Flag, ShieldUser } from 'lucide-react';
 
 const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
@@ -9,7 +9,9 @@ const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
        <p className='text-sm'>Please choose players from Available section</p>
     </div>
   )
-   
+
+
+
   return (
      <div className='grid grid-cols-1 md:grid-cols-3 justify-items-center max-w-[1180px] mx-auto mt-5 gap-3'>
         {selectedPlayers.map(player => {
@@ -25,6 +27,11 @@ const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
           price,
           id
         } = player;
+
+        const removePlayerHandle = ()=>{
+          toast.success(`${player_name} Remove successfully!`);
+          removePlayer(id);
+        }
         
         return(
          <div key={player.id} className="card bg-white w-96 shadow-sm">
@@ -60,7 +67,7 @@ const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
                          <p className='text-gray-900 font-semibold'>Price : {price}</p>
 
                            <div className="card-actions justify-end">
-                              <button type="button"  onClick={()=>removePlayer(id)} className="btn btn-xs">Remove</button>
+                              <button type="button"  onClick={removePlayerHandle} className="btn btn-xs">Remove</button>
                            </div>
                     </div>
                  </div>
