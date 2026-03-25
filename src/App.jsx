@@ -88,6 +88,8 @@ function App() {
      <SelectedPlayers 
      selectedPlayers={selectedPlayers} 
      removePlayer={removePlayer}
+     coin={coin}
+     setCoin={setCoin} 
      ></SelectedPlayers>
     }
 

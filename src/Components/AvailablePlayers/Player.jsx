@@ -22,7 +22,7 @@ const Player = ({player, SelectedBtn, selectedPlayers, setCoin, coin}) => {
        if(newCoin >= 0){
          setCoin(coin - price);
        }else{
-        toast.success(`${player_name} Not enough coin to purchase this players`);
+        toast.error(`${player_name} Not enough coin to purchase this players`);
         return;
        }
         toast.success(`${player_name} selected successfully!`);

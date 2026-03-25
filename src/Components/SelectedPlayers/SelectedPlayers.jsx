@@ -2,7 +2,7 @@ import React from 'react';
  import { toast } from 'react-toastify';
 import { Flag, ShieldUser } from 'lucide-react';
 
-const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
+const SelectedPlayers = ({selectedPlayers, removePlayer, coin, setCoin}) => {
   if(selectedPlayers.length === 0) return(
     <div className='text-center text-gray-500'>
        <p className=''>No players selected yet.</p>
@@ -31,6 +31,7 @@ const SelectedPlayers = ({selectedPlayers, removePlayer }) => {
         const removePlayerHandle = ()=>{
           toast.success(`${player_name} Remove successfully!`);
           removePlayer(id);
+           setCoin(price + coin);
         }
         
         return(
